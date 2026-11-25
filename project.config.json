@@ -1,0 +1,17 @@
+{
+  "layoutMode": "business-first",
+  "slug": "fap-workbench",
+  "packageName": "@xyb-community/fap-workbench",
+  "completion": "复诊时能说清息肉负荷变化、手术史与家族筛查进度",
+  "title": "家族性腺瘤性息肉病（FAP）患者与家属工作台",
+  "description": "家族性腺瘤性息肉病（FAP）患者与家属的本机优先工作台：肠镜与息肉负荷记录、预防性手术与储袋随访、十二指肠/甲状腺监测、家族筛查与遗传咨询准备",
+  "businessWidth": 0.65,
+  "scenario": "记录每次肠镜的息肉数量与最大径、术后排便与储袋功能、家族成员筛查进度，复诊前一页整理",
+  "coreFlow": [
+    "打开看板看下次筛查时间",
+    "记录一次肠镜/手术或排便情况",
+    "复诊前生成整理页"
+  ],
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/fap-workbench",
+  "targetUsers": "FAP 患者与家属（家族筛查协调者）"
+}
