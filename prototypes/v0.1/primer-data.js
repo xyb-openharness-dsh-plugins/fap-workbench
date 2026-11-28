@@ -9,10 +9,10 @@
  * 演示数据说明：本文件里没有患者数据，只有公开信息整理；链接点击后才会离开本页。
  */
 window.DISEASE_PRIMER = {
-  brand: '小腺宝 FapPal',
+  brand: '小息宝 FapPal',
   name: '家族性腺瘤性息肉病',
   en: 'Familial Adenomatous Polyposis（FAP；OMIM 175100 / ORPHA:733）',
-  updated: '2026-11-25',
+  updated: '2026-11-28',
   sections: [
     /* ---------------------------------------------------------------- ① 定义 */
     {
